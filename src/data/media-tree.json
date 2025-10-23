@@ -1,0 +1,72 @@
+[
+  {
+    "id": "L_MKT",
+    "name": "Marketing",
+    "children": [
+      {
+        "id": "L_MEDIA",
+        "name": "Media",
+        "children": [
+          {
+            "id": "L_PAID",
+            "name": "Paid",
+            "children": [
+              {
+                "id": "L_SEARCH",
+                "name": "Search",
+                "children": [
+                  { "id": "V_GOOGLE_ADS", "name": "Google Ads CPC"}
+                ]
+              },
+              {
+                "id": "L_SOCIAL",
+                "name": "Social",
+                "children": [
+                  { "id": "V_META_ADS", "name": "Meta Ads Spend"},
+                  { "id": "V_TIKTOK_ADS", "name": "TikTok Ads Spend"}
+                ]
+              },
+              {
+                "id": "L_DISPLAY",
+                "name": "Display",
+                "children": [
+                  { "id": "V_PROGRAMMATIC", "name": "Programmatic CPM"}
+                ]
+              }
+            ]
+          },
+          {
+            "id": "L_OWNED",
+            "name": "Owned",
+            "children": [
+              { "id": "V_NEWSLETTER", "name": "Newsletter CTR" }
+            ]
+          },
+          {
+            "id": "L_EARNED",
+            "name": "Earned",
+            "children": [
+              { "id": "V_PR_MENTIONS", "name": "PR Mentions" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "L_SEO",
+        "name": "SEO",
+        "children": [
+          { "id": "V_TRAFFIC_SEO", "name": "Traffic SEO" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "L_PRODUCT",
+    "name": "Produit",
+    "children": [
+      { "id": "V_CONVERSION_RATE", "name": "Taux de conversion" }
+    ]
+  }
+]
+
+
